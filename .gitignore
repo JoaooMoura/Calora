@@ -1,0 +1,19 @@
+﻿# Dependencias
+node_modules/
+
+# Configuracao local do Claude (so sua maquina)
+.claude/settings.local.json
+.claude/team-memory/
+
+# Segredos: a senha do CouchDB NUNCA vai para o Git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+*.secrets
+secrets/
+couchdb*.ini
+local.ini
+credentials*.json
